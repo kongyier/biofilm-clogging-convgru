@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+results/
+losses/
+images/
+*.pth
+*.pth.tar
+.DS_Store

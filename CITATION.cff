@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Biofilm Morphology Prediction with ConvGRU"
+message: "If you use this code, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: "Kong"
+    given-names: "[Given Name]"
+  - family-names: "Zeng"
+    given-names: "[Given Name]"
+version: "1.0.0"
+license: "MIT"
